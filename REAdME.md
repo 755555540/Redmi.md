@@ -125,4 +125,60 @@ ES1	1997	Первая спецификация языка
 ES3	1999	Регулярные выражения, try/catch
 ES5	2009	strict mode, JSON, новые методы массивов
 ES6 (ES2015)	2015	Классы, стрелочные функции, модули, let/const
-ES7–ES11	2016–2020	Async/await, includes(), flat(), optional chaining и др.
+ES7–ES11	2016–2020	Async/await, includes(), flat(), optional chaining и др.⚙️ JavaScript чӣ гуна кор мекунад?
+JavaScript як забони барномасозии скриптӣ мебошад, ки асосан барои илова кардани интерактивӣ ба саҳифаҳои веб истифода мешавад. Он дар дохили браузер кор мекунад ва ба корбарон имкон медиҳад, ки бо вебсайтҳо муошират кунанд.
+
+🧩 1. Ҷойгиршавӣ дар HTML
+JavaScript одатан дар дохили файлҳои HTML ҷойгир мешавад — ё мустақиман дар <script>-тег, ё ҳамчун файли алоҳидаи .js.
+
+html
+<script>
+  alert("Салом, ҷаҳон!");
+</script>
+🌐 2. Интерпретатсия дар браузер
+Браузерҳо (монанди Chrome, Firefox, Edge) дорои моторҳои JavaScript мебошанд, ки кодро мехонанд ва иҷро мекунанд. Масалан:
+
+V8 — дар Google Chrome
+
+SpiderMonkey — дар Firefox
+
+Chakra — дар версияҳои кӯҳнаи Edge
+
+🖱️ 3. Муошират бо DOM
+JavaScript метавонад ба DOM (Document Object Model) дастрасӣ пайдо кунад — яъне сохтори саҳифаи HTML. Бо ин роҳ, он метавонад:
+
+Матн ё услуби элементҳоро тағйир диҳад
+
+Элементҳои нав эҷод кунад
+
+Ба кликҳо, ҳаракатҳо ва дигар ҳодисаҳо (events) вокуниш нишон диҳад
+
+javascript
+document.getElementById("btn").addEventListener("click", function() {
+  alert("Шумо тугмаро пахш кардед!");
+});
+🔄 4. Асинхронӣ ва API
+JavaScript метавонад дархостҳои шабакавӣ (network requests) фиристад — масалан, барои гирифтани маълумот аз сервер:
+
+javascript
+fetch("https://api.example.com/data")
+  .then(response => response.json())
+  .then(data => console.log(data));
+Ин корро бе боздоштани дигар қисмҳои саҳифа иҷро мекунад — инро асинхронӣ меноманд.
+
+🧠 5. Иҷрои логика ва ҳисобҳо
+JavaScript инчунин барои:
+
+Ҳисобҳо ва алгоритмҳо
+
+Шартҳо ва даврҳо (if, for, while)
+
+Сохтани объектҳо ва массивҳо
+
+Истифодаи функсияҳо ва синфҳо
+
+javascript
+function jam(a, b) {
+  return a + b;
+}
+console.log(jam(3, 5)); // 8
